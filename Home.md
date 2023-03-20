@@ -45,7 +45,7 @@ virtualBox下载地址：https://www.virtualbox.org/wiki/Downloads
 
 ## 将vagrant加入到系统环境变量中
 
-![image-20230307112703099](README/image-20230307112703099.png)
+![image-20230307112703099](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230307112703099.png)
 
 ## 初始化Vagrantfile
 
@@ -54,7 +54,7 @@ virtualBox下载地址：https://www.virtualbox.org/wiki/Downloads
 
 > D:\HashiCorp\Vagrant\bin>vagrant init
 
-![image-20230307112058193](README/image-20230307112058193.png)
+![image-20230307112058193](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230307112058193.png)
 
 ## 修改Vagrantfile并执行创建虚拟机命令
 
@@ -188,8 +188,8 @@ docker-compose -f redis/docker-compose.yml up -d && docker-compose -f mongo/dock
 
 > 共享配置信息被我放在了`application-dev.yml`中，可以自行查看且修改
 
-![](README/nacos-config.png)
-![](README/nacos-config2.png)
+![](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/nacos-config.png)
+![](README/[nacos-config2.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/nacos-config2.png))
 
 # Sentinel配置 (数据我已添加完，下面是演示)
 
@@ -200,8 +200,8 @@ docker-compose -f redis/docker-compose.yml up -d && docker-compose -f mongo/dock
 2. hospital服务设置统一限流
 
 对于限流和降级，可以在gateway中配置，也可以在单一application中配置，异常统一配置在`org.xiaowu.behappy.common.sentinel.exception.SentinelExceptionHandler`
-![img.png](README/sentinel1.png) 或
-![img.png](README/sentinel2.png)
+![img.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/sentinel1.png) 或
+![img.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/sentinel2.png)
 注：gateway中，每一个RouteDefinition都有id唯一标识，格式为ReactiveCompositeDiscoveryClient_{微服务名}，所以routeId配置成{微服务名}是不生效的
 
 关于sentinel的详细教程可以参考：https://wang-xiaowu.github.io/posts/c7b26cd1/
@@ -215,9 +215,9 @@ canal-client参考：https://github.com/behappy-project/behappy-canal
 
 ### 修改serverMode为rabbitMQ, 配置基本信息
 
-![image-20230308143801239](README/image-20230308143801239.png)
+![image-20230308143801239](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230308143801239.png)
 
-![img_1.png](README/img_16.png)
+![img_1.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_16.png)
 
 ### 其次配置rabbitMQ，添加queue和exchange以及vhost等
 
@@ -227,15 +227,15 @@ canal-client参考：https://github.com/behappy-project/behappy-canal
 >
 > 创建一个命名为`instance`的binding，绑定`amq.direct` exchange下的queue `instance`
 
-![image-20230308140633838](README/image-20230308140633838.png)
+![image-20230308140633838](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230308140633838.png)
 
-![image-20230308140808435](README/image-20230308140808435.png)
+![image-20230308140808435](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230308140808435.png)
 
-![image-20230308140859887](README/image-20230308140859887.png)
+![image-20230308140859887](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230308140859887.png)
 
 ### 最后配置instance.properties(先点击新建instance -> 再载入模板 -> 命名为`instance `)
 
-![img_2.png](README/img_17.png)
+![img_2.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_17.png)
 
 ### 配置完查看`instance`和`server`的log是否启动成功
 
@@ -280,23 +280,23 @@ BehappyUserApplication
 >
 > 基础路径：http://localhost:8201
 
-![image-20230308154527522](README/image-20230308154527522.png)
+![image-20230308154527522](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230308154527522.png)
 
 ### 导入医院数据
 
-![image-20230308154612826](README/image-20230308154612826.png)
+![image-20230308154612826](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230308154612826.png)
 
 ### 添加科室信息
 
 > **找到behappy-manager/resources下的department.json, 复制粘贴-科室列表**
 
-![image-20230308154651739](README/image-20230308154651739.png)
+![image-20230308154651739](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230308154651739.png)
 
 ### 添加排班信息
 
 > **找到behappy-manager/resources下的schedule.json, 复制粘贴-排班列表**
 
-![image-20230308154723241](README/image-20230308154723241.png)
+![image-20230308154723241](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230308154723241.png)
 
 ### 登陆behappy-hospital-user, 完成注册登陆
 
@@ -304,7 +304,7 @@ BehappyUserApplication
 
 #### 使用手机号或者微信登陆(目前是模拟发送短信, 在MsmService中可自行打开注释. 微信登陆使用谷粒学院的key和secret)
 
-![img_3.png](README/img_3.png)
+![img_3.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_3.png)
 
 > **登陆后会回调到`myheader.vue的loginCallback方法中`, 如果openid为空则说明此用户为新用户, 需要绑定手机号. 接着打开手机登录层，绑定手机号**
 
@@ -314,61 +314,61 @@ BehappyUserApplication
 
 #### 已取消了图片验证, 可以不传图片, 如果传图片, 记得将oss模块中的key和secret补全
 
-![img_5.png](README/img_5.png)
+![img_5.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_5.png)
 
 #### 登陆到admin, 通过认证
 
-![img_4.png](README/img_4.png)
+![img_4.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_4.png)
 
 ### 下单流程
 
 #### 添加就诊人
 
-![image-20230308175133552](README/image-20230308175133552.png)
+![image-20230308175133552](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230308175133552.png)
 
 #### 回到科室页，找到`多发性硬化专科门诊`科室(仅此科室有数据)
 
-![image-20230308175310762](README/image-20230308175310762.png)
+![image-20230308175310762](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/image-20230308175310762.png)
 
 #### 进行挂号
 
-![img_7.png](README/img_7.png)
+![img_7.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_7.png)
 
 #### 进行支付(目前3秒轮询查询订单状态, 待已支付后窗口关闭)
 
-![img_6.png](README/img_6.png)
+![img_6.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_6.png)
 
 ### 退单流程
 
 #### 退单逻辑在`OrderService-cancelOrder, 可自行将时间限定注释打开`
 
-![img_8.png](README/img_8.png)
+![img_8.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_8.png)
 
 ### spring boot admin查看各模块状态
 
-![img.png](README/img_9.png)
+![img.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_9.png)
 
 ### xxl job (数据我已添加完，下面是演示)
 
 #### 添加执行器（AppName必须和`xxl.job.executor.appname`保持一致）
 
-![img_1.png](README/img_10.png)
+![img_1.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_10.png)
 
-![img_2.png](README/img_11.png)
+![img_2.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_11.png)
 
 #### 添加任务(handler对应代码在`ReminderXxlJob`)
 
-![img_3.png](README/img_12.png)
+![img_3.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_12.png)
 
 #### 执行日志查看
 
-![img_4.png](README/img_13.png)
+![img_4.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_13.png)
 
 ### 查看msm服务
 
 > 接收到了mq的提醒消息
 
-![img.png](README/img_14.png)
+![img.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_14.png)
 
 # 各服务地址一览
 
