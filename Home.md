@@ -18,8 +18,8 @@ alibaba,cloud,springboot,最佳实践版本:https://github.com/alibaba/spring-cl
 | Spring Cloud Alibaba | 2022.0.0.0-RC1 |
 | Mybatis Plus         | 3.5.3.1        |
 | Spring Doc Open Api  | 2.0.2          |
-| Behappy-Redis        | 3.0.3          |
-| Behappy-Canal        | 3.0.2          |
+| Behappy-Redis        | 3.0.3(https://github.com/behappy-project/behappy-redis)          |
+| Behappy-Canal        | 3.0.2(https://github.com/behappy-project/behappy-canal)          |
 | Wxpay-Sdk            | 0.0.3          |
 | Hutool               | 5.8.11         |
 | Xxl job              | 2.3.1          |
