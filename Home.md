@@ -32,8 +32,8 @@ alibaba,cloud,springboot,最佳实践版本:https://github.com/alibaba/spring-cl
 - [x] sentinel整合
 - [x] nacos配置中心整合
 - [x] seata整合
-- [ ] druid-springboot3 - 0%
 - [x] 整合canal，保证数据库缓存一致性
+- [ ] druid-springboot3 - 0%
 - [ ] k8s部署 - 0%
 
 # 环境搭建
@@ -176,7 +176,7 @@ cd ~ && git clone https://github.com/behappy-hospital/behappy-docker-application
 ```bash
 cd behappy-docker-application/ && docker-compose -f mysql/docker-compose.yml up -d
 
-创建好mysql后，执行doc/05-sql以及doc/nacos下的sql文件： tables_xxl_job.sql-》yygh_manager.sql-》yygh初始化表结构.sql-》yygh初始化数据.sql-》nacos初始化表结构.sql-》nacos初始化数据.sql-》canal.sql
+创建好mysql后，执行doc/05-sql以及doc/nacos下的sql文件： tables_xxl_job.sql-》yygh_manager.sql-》yygh初始化表结构.sql-》yygh初始化数据.sql-》nacos初始化表结构.sql-》nacos初始化数据.sql-》canal.sql-》seata/mysql.sql
 ```
 
 - 启动其他组件
