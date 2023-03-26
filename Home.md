@@ -13,7 +13,7 @@ alibaba,cloud,springboot,最佳实践版本:https://github.com/alibaba/spring-cl
 
 | 依赖                 | 版本             |
 | -------------------- |----------------|
-| Spring Boot          | 3.0.3          |
+| Spring Boot          | 3.0.5          |
 | Spring Cloud         | 2022.0.1       |
 | Spring Cloud Alibaba | 2022.0.0.0-RC1 |
 | Mybatis Plus         | 3.5.3.1        |
