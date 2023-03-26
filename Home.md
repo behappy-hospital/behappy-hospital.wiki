@@ -29,11 +29,12 @@ alibaba,cloud,springboot,最佳实践版本:https://github.com/alibaba/spring-cl
 # TODO
 
 - [x] swagger3 -> springDoc open api
-- [x] sentinel业务整合
+- [x] sentinel整合
 - [x] nacos配置中心整合
-- [ ] seata业务整合 - 0%
+- [x] seata整合
 - [ ] druid-springboot3 - 0%
 - [x] 整合canal，保证数据库缓存一致性
+- [] k8s部署 - 0%
 
 # 环境搭建
 
