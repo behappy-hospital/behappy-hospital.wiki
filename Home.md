@@ -181,7 +181,7 @@ cd behappy-docker-application/ && docker-compose -f mysql/docker-compose.yml up 
 - 启动其他组件
 
 ```bash
-docker-compose -f redis/docker-compose.yml up -d && docker-compose -f mongo/docker-compose.yml up -d && docker-compose -f rabbitmq/docker-compose.yaml up -d && docker-compose -f nacos/docker-compose.yml up -d && docker-compose -f sentinel/docker-compose.yml up -d && docker-compose -f xxl-job-admin/docker-compose.yml up -d && docker-compose -f canal/docker-compose.yml up -d
+docker-compose -f redis/docker-compose.yml up -d && docker-compose -f mongo/docker-compose.yml up -d && docker-compose -f rabbitmq/docker-compose.yaml up -d && docker-compose -f nacos/docker-compose.yml up -d && docker-compose -f sentinel/docker-compose.yml up -d && docker-compose -f xxl-job-admin/docker-compose.yml up -d && docker-compose -f canal/docker-compose.yml up -d && docker-compose -f seata/docker-compose.yml up -d
 ```
 
 # Nacos配置 (数据我已添加完，下面是演示)
@@ -238,6 +238,43 @@ canal-client参考：https://github.com/behappy-project/behappy-canal
 ![img_2.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_17.png)
 
 ### 配置完查看`instance`和`server`的log是否启动成功
+
+# Seata配置 (数据我已添加完，下面是演示)
+
+> seata/分布式事务学习可见blog：https://wang-xiaowu.github.io/posts/4a100baa/ , https://wang-xiaowu.github.io/posts/cdcc4eae/
+
+## 补充微服务中bootstrap.yml文件seata配置
+```yaml
+seata:
+  registry: # TC服务注册中心的配置，微服务根据这些信息去注册中心获取tc服务地址
+    # 参考tc服务自己的registry.conf中的配置
+    type: nacos
+    nacos: # tc
+      server-addr: ${NACOS_SERVER:192.168.56.100:8848}
+      namespace: 2f060af4-6ceb-460a-acb8-0acf6715d20e
+      group: DEFAULT_GROUP
+      application: seata-server # tc服务在nacos中的服务名称
+      username: ${NACOS_USERNAME:nacos}
+      password: ${NACOS_PASSWORD:nacos}
+  tx-service-group: seata-demo # 事务组，根据这个获取tc服务的cluster名称
+  config:
+    type: nacos
+    nacos:
+      server-addr: ${NACOS_SERVER:192.168.56.100:8848}
+      namespace: 2f060af4-6ceb-460a-acb8-0acf6715d20e
+      group: DEFAULT_GROUP
+      username: ${NACOS_USERNAME:nacos}
+      password: ${NACOS_PASSWORD:nacos}
+      data-id: client.properties
+```
+## 补充nacos配置(初始化数据中我已补充在doc/nacos/nacos初始化数据.sql)
+![image](https://user-images.githubusercontent.com/44340137/227769655-eeda9004-dcfa-4410-9701-8b621749d70d.png)
+## docker-compose方式启动seata
+- `docker-compose -f seata/docker-compose.yml up -d`
+- 查看是否成功
+![image](https://user-images.githubusercontent.com/44340137/227769744-5e544e82-a6a3-4579-8414-149b1718e48e.png)
+![image](https://user-images.githubusercontent.com/44340137/227769748-a25ca1a8-5b91-4e6d-911c-f073dc1f4457.png)
+
 
 # 服务配置+启动
 
@@ -410,7 +447,7 @@ BehappyUserApplication
 
 ### spring doc地址
 
-地址：http://localhost:8088/swagger-ui/index.html
+地址：http://localhost:8088/swagger-ui.html
 
 ### xxl job admin
 
@@ -461,6 +498,7 @@ BehappyUserApplication
 │  ├─behappy-common-mongo --mongo模块
 │  ├─behappy-common-mybatis --mybatis模块
 │  ├─behappy-common-rmq --rabbit mq模块
+│  ├─behappy-common-seata --seata模块
 │  └─behappy-common-sentinel --sentinel/feign配置模块
 ├─behappy-executor-task --放定时任务, 整合xxl-job使用
 ├─behappy-gateway --网关模块
