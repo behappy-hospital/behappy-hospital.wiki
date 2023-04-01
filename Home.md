@@ -34,8 +34,6 @@ alibaba,cloud,springboot,最佳实践版本:https://github.com/alibaba/spring-cl
 - [x] seata整合
 - [x] 整合canal，保证数据库缓存一致性
 - [ ] druid-springboot3 - 0%
-- [ ] GraalVM Native Image - 0%
-- [ ] k8s部署 - 0%
 
 # 环境搭建
 
