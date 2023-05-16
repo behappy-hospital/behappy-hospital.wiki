@@ -389,6 +389,11 @@ BehappyUserApplication
 
 #### 添加执行器（AppName必须和`xxl.job.executor.appname`保持一致）
 
+> 注：`xxl.job.executor.address`最好手动注册配置
+> 
+> xxl.job.executor.address=${EXECUTOR_HOST}:${EXECUTOR_PORT}，EXECUTOR_HOST 的格式为：http://(ip/域名)
+
+
 ![img_1.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_10.png)
 
 ![img_2.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_11.png)
