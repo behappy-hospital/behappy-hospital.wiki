@@ -392,6 +392,8 @@ BehappyUserApplication
 > 注：`xxl.job.executor.address`最好手动注册配置
 > 
 > xxl.job.executor.address=${EXECUTOR_HOST}:${EXECUTOR_PORT}，EXECUTOR_HOST 的格式为：http://(ip/域名)
+>
+> 这里需要注意，executor的8081端口只是tomcat启动端口，而xxl-admin真正与之交互的实际是9999
 
 
 ![img_1.png](https://github.com/behappy-hospital/behappy-hospital/blob/master/README/img_10.png)
