@@ -33,7 +33,7 @@ alibaba,cloud,springboot,最佳实践版本:https://github.com/alibaba/spring-cl
 - [x] nacos配置中心整合
 - [x] seata整合
 - [x] 整合canal，保证数据库缓存一致性
-- [ ] druid-springboot3 - 0%
+- [x] druid-springboot3 - 0%
 
 # 环境搭建
 
