@@ -23,7 +23,7 @@ alibaba,cloud,springboot,最佳实践版本:https://github.com/alibaba/spring-cl
 | Wxpay-Sdk            | 0.0.3          |
 | Hutool               | 5.8.11         |
 | Xxl job              | 2.3.1          |
-| Druid                | 1.2.15         |
+| Druid                | 1.2.20         |
 | Spring Boot Admin    | 3.0.0          |
 
 # TODO
